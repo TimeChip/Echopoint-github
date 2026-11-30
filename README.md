@@ -62,7 +62,7 @@ An example player file is available at
       Win64\UE4SS-settings.ini
       Win64\Mods
 7. If upgrading from an older UE4SS installation, remove any old xinput_3.dll from the Win64 folder.
-8. Launch Echopoint Nova once. A UE4SS console window should appear, and UE4SS.log should be created in the Win64 folder.
+8. Launch Echopoint Nova once. A UE4SS console window should appear, when pressing **F10** and UE4SS.log should be created in the Win64 folder.
 
 ## Install the game mod
 
