@@ -1,0 +1,11 @@
+description: Basic Echo Point Nova Archipelago player file
+name: Cutless
+
+game: Echo Point Nova
+
+requires:
+  version: 0.6.9
+  game:
+    Echo Point Nova: 0.0.1
+
+Echo Point Nova: {}

@@ -1,0 +1,608 @@
+{
+  "schema_version": 1,
+  "game": "Echo Point Nova",
+  "catalog_policy": "Enabled entries form the complete randomized item pool. IDs are stable after release.",
+  "test_generation": {
+    "fill_item_key": "agility_orb"
+  },
+  "items": [
+    {
+      "key": "jump_boots",
+      "name": "Jump Boots",
+      "ap_id": 2001,
+      "enabled": true,
+      "verification": "runtime_verified",
+      "classification": "progression",
+      "kind": "movement",
+      "pool_count": 1,
+      "grant": {
+        "method": "player_ability",
+        "template_location_key": "crash_site_jump_boots",
+        "ability_name": "DoubleJump",
+        "ability_value": 1,
+        "refresh_jumps": true
+      }
+    },
+    {
+      "key": "pickaxe",
+      "name": "Pickaxe",
+      "ap_id": 2002,
+      "enabled": true,
+      "verification": "runtime_verified",
+      "classification": "progression",
+      "kind": "weapon",
+      "pool_count": 1,
+      "grant": {
+        "method": "weapon_class",
+        "template_location_key": "tutorial_pickaxe",
+        "class_full_name": "BlueprintGeneratedClass /Game/Ents/BasicGuns/BP_PickAxe.BP_PickAxe_C",
+        "class_asset_path": "/Game/Ents/BasicGuns/BP_PickAxe",
+        "template_asset_path": "/Game/Ents/ProxItems/WeaponPickups/BP_WeaponPickup_Pickaxe",
+        "template_default_object_full_name": "BP_WeaponPickup_Pickaxe_C /Game/Ents/ProxItems/WeaponPickups/BP_WeaponPickup_Pickaxe.Default__BP_WeaponPickup_Pickaxe_C",
+        "archetype": "melee",
+        "slot": 6
+      }
+    },
+    {
+      "key": "hoverboard",
+      "name": "Hoverboard",
+      "ap_id": 2003,
+      "enabled": true,
+      "verification": "runtime_verified",
+      "classification": "progression",
+      "kind": "movement",
+      "pool_count": 1,
+      "grant": {
+        "method": "player_ability",
+        "template_location_key": "hoverboard_area_hoverboard",
+        "ability_name": "Hoverboard",
+        "ability_value": 6,
+        "refresh_jumps": false
+      }
+    },
+    {
+      "key": "grapple",
+      "name": "Grapple",
+      "ap_id": 2004,
+      "enabled": true,
+      "verification": "runtime_verified",
+      "classification": "progression",
+      "kind": "movement",
+      "pool_count": 1,
+      "grant": {
+        "method": "player_ability",
+        "template_location_key": "assault_course_grapple",
+        "ability_name": "ClassicGrapple",
+        "ability_value": 4,
+        "refresh_jumps": false
+      }
+    },
+    {
+      "key": "progressive_artifact",
+      "name": "Progressive Artifact",
+      "ap_id": 3001,
+      "enabled": true,
+      "verification": "engine_api_verified",
+      "classification": "progression",
+      "kind": "progressive_artifact",
+      "pool_count": 8,
+      "grant": {
+        "method": "artifact_progress",
+        "count": 8
+      }
+    },
+    {
+      "key": "progressive_power",
+      "name": "Progressive Power",
+      "ap_id": 3002,
+      "enabled": true,
+      "verification": "engine_enum_and_classes_verified",
+      "classification": "progression",
+      "kind": "progressive_power",
+      "pool_count": 4,
+      "grant": {
+        "method": "progressive_power",
+        "stages": [
+          {
+            "name": "Grenade",
+            "hammer_type": 3,
+            "class_full_name": "BlueprintGeneratedClass /Game/Ents/BasicGuns/BP_Sledge_Nade.BP_Sledge_Nade_C",
+            "class_asset_path": "/Game/Ents/BasicGuns/BP_Sledge_Nade"
+          },
+          {
+            "name": "Wind Blast",
+            "hammer_type": 1,
+            "class_full_name": "BlueprintGeneratedClass /Game/Ents/BasicGuns/BP_Sledge_Wind.BP_Sledge_Wind_C",
+            "class_asset_path": "/Game/Ents/BasicGuns/BP_Sledge_Wind"
+          },
+          {
+            "name": "Ice Blast",
+            "hammer_type": 4,
+            "class_full_name": "BlueprintGeneratedClass /Game/Ents/BasicGuns/BP_Sledge_Ice.BP_Sledge_Ice_C",
+            "class_asset_path": "/Game/Ents/BasicGuns/BP_Sledge_Ice"
+          },
+          {
+            "name": "Fire Blast",
+            "hammer_type": 2,
+            "class_full_name": "BlueprintGeneratedClass /Game/Ents/BasicGuns/BP_Sledge_Flame.BP_Sledge_Flame_C",
+            "class_asset_path": "/Game/Ents/BasicGuns/BP_Sledge_Flame"
+          }
+        ]
+      }
+    },
+    {
+      "key": "ar_01",
+      "name": "Assault Rifle 01",
+      "ap_id": 4001,
+      "enabled": true,
+      "verification": "game_weapon_class",
+      "classification": "useful",
+      "kind": "weapon",
+      "pool_count": 1,
+      "grant": {
+        "method": "weapon_class",
+        "class_full_name": "BlueprintGeneratedClass /Game/Ents/BasicGuns/BP_LPSP_WEP_AR_01.BP_LPSP_WEP_AR_01_C",
+        "class_asset_path": "/Game/Ents/BasicGuns/BP_LPSP_WEP_AR_01",
+        "fallback_template_location_key": "crash_site_revolver",
+        "archetype": "assault_rifle",
+        "slot": 3,
+        "template_location_key": "discovered_lava11_bp_weaponpickupbase_c_e73d99ce"
+      }
+    },
+    {
+      "key": "ar_02",
+      "name": "Assault Rifle 02",
+      "ap_id": 4002,
+      "enabled": true,
+      "verification": "game_weapon_class",
+      "classification": "useful",
+      "kind": "weapon",
+      "pool_count": 1,
+      "grant": {
+        "method": "weapon_class",
+        "class_full_name": "BlueprintGeneratedClass /Game/Ents/BasicGuns/BP_LPSP_WEP_AR_02.BP_LPSP_WEP_AR_02_C",
+        "class_asset_path": "/Game/Ents/BasicGuns/BP_LPSP_WEP_AR_02",
+        "fallback_template_location_key": "crash_site_revolver",
+        "archetype": "assault_rifle",
+        "slot": 3,
+        "template_location_key": "discovered_windtemple_bp_weaponpickupbase_c_7ed69475"
+      }
+    },
+    {
+      "key": "ar_03",
+      "name": "Assault Rifle 03",
+      "ap_id": 4003,
+      "enabled": true,
+      "verification": "game_weapon_class",
+      "classification": "useful",
+      "kind": "weapon",
+      "pool_count": 1,
+      "grant": {
+        "method": "weapon_class",
+        "class_full_name": "BlueprintGeneratedClass /Game/Ents/BasicGuns/BP_LPSP_WEP_AR_03.BP_LPSP_WEP_AR_03_C",
+        "class_asset_path": "/Game/Ents/BasicGuns/BP_LPSP_WEP_AR_03",
+        "fallback_template_location_key": "crash_site_revolver",
+        "archetype": "assault_rifle",
+        "slot": 3
+      }
+    },
+    {
+      "key": "gl_01",
+      "name": "Grenade Launcher",
+      "ap_id": 4004,
+      "enabled": true,
+      "verification": "game_weapon_class",
+      "classification": "useful",
+      "kind": "weapon",
+      "pool_count": 1,
+      "grant": {
+        "method": "weapon_class",
+        "class_full_name": "BlueprintGeneratedClass /Game/Ents/BasicGuns/BP_LPSP_WEP_GL_01.BP_LPSP_WEP_GL_01_C",
+        "class_asset_path": "/Game/Ents/BasicGuns/BP_LPSP_WEP_GL_01",
+        "fallback_template_location_key": "crash_site_revolver",
+        "archetype": "explosive",
+        "slot": 5,
+        "template_location_key": "discovered_forest2_bp_weaponpickupbase_c_9d92865b"
+      }
+    },
+    {
+      "key": "handgun_01",
+      "name": "Handgun 01",
+      "ap_id": 4005,
+      "enabled": true,
+      "verification": "game_weapon_class",
+      "classification": "useful",
+      "kind": "weapon",
+      "pool_count": 1,
+      "grant": {
+        "method": "weapon_class",
+        "class_full_name": "BlueprintGeneratedClass /Game/Ents/BasicGuns/BP_LPSP_WEP_Handgun_01.BP_LPSP_WEP_Handgun_01_C",
+        "class_asset_path": "/Game/Ents/BasicGuns/BP_LPSP_WEP_Handgun_01",
+        "fallback_template_location_key": "crash_site_revolver",
+        "archetype": "pistol",
+        "slot": 0
+      }
+    },
+    {
+      "key": "handgun_02",
+      "name": "Handgun 02",
+      "ap_id": 4006,
+      "enabled": true,
+      "verification": "game_weapon_class",
+      "classification": "useful",
+      "kind": "weapon",
+      "pool_count": 1,
+      "grant": {
+        "method": "weapon_class",
+        "class_full_name": "BlueprintGeneratedClass /Game/Ents/BasicGuns/BP_LPSP_WEP_Handgun_02.BP_LPSP_WEP_Handgun_02_C",
+        "class_asset_path": "/Game/Ents/BasicGuns/BP_LPSP_WEP_Handgun_02",
+        "fallback_template_location_key": "crash_site_revolver",
+        "archetype": "pistol",
+        "slot": 0
+      }
+    },
+    {
+      "key": "handgun_03",
+      "name": "Handgun 03",
+      "ap_id": 4007,
+      "enabled": true,
+      "verification": "game_weapon_class",
+      "classification": "useful",
+      "kind": "weapon",
+      "pool_count": 1,
+      "grant": {
+        "method": "weapon_class",
+        "class_full_name": "BlueprintGeneratedClass /Game/Ents/BasicGuns/BP_LPSP_WEP_Handgun_03.BP_LPSP_WEP_Handgun_03_C",
+        "class_asset_path": "/Game/Ents/BasicGuns/BP_LPSP_WEP_Handgun_03",
+        "fallback_template_location_key": "crash_site_revolver",
+        "archetype": "pistol",
+        "slot": 0,
+        "template_location_key": "discovered_zone_46_bp_weaponpickupbase_c_fbad18d6"
+      }
+    },
+    {
+      "key": "handgun_revolver",
+      "name": "Revolver",
+      "ap_id": 1001,
+      "enabled": true,
+      "verification": "game_weapon_class",
+      "classification": "useful",
+      "kind": "weapon",
+      "pool_count": 1,
+      "grant": {
+        "method": "weapon_class",
+        "class_full_name": "BlueprintGeneratedClass /Game/Ents/BasicGuns/BP_LPSP_WEP_Handgun_Revolver.BP_LPSP_WEP_Handgun_Revolver_C",
+        "class_asset_path": "/Game/Ents/BasicGuns/BP_LPSP_WEP_Handgun_Revolver",
+        "fallback_template_location_key": "crash_site_revolver",
+        "archetype": "pistol",
+        "slot": 0,
+        "template_location_key": "crash_site_revolver"
+      }
+    },
+    {
+      "key": "lmg",
+      "name": "Light Machine Gun",
+      "ap_id": 4008,
+      "enabled": true,
+      "verification": "game_weapon_class",
+      "classification": "useful",
+      "kind": "weapon",
+      "pool_count": 1,
+      "grant": {
+        "method": "weapon_class",
+        "class_full_name": "BlueprintGeneratedClass /Game/Ents/BasicGuns/BP_LPSP_WEP_LMG.BP_LPSP_WEP_LMG_C",
+        "class_asset_path": "/Game/Ents/BasicGuns/BP_LPSP_WEP_LMG",
+        "fallback_template_location_key": "crash_site_revolver",
+        "archetype": "assault_rifle",
+        "slot": 3
+      }
+    },
+    {
+      "key": "mr22",
+      "name": "MR-22",
+      "ap_id": 4009,
+      "enabled": true,
+      "verification": "game_weapon_class",
+      "classification": "useful",
+      "kind": "weapon",
+      "pool_count": 1,
+      "grant": {
+        "method": "weapon_class",
+        "class_full_name": "BlueprintGeneratedClass /Game/Ents/BasicGuns/BP_LPSP_WEP_MR22.BP_LPSP_WEP_MR22_C",
+        "class_asset_path": "/Game/Ents/BasicGuns/BP_LPSP_WEP_MR22",
+        "fallback_template_location_key": "crash_site_revolver",
+        "archetype": "assault_rifle",
+        "slot": 3,
+        "template_location_key": "discovered_annulus_bp_weaponpickupbase_c_462e5e4e"
+      }
+    },
+    {
+      "key": "rl_01",
+      "name": "Rocket Launcher",
+      "ap_id": 4010,
+      "enabled": true,
+      "verification": "game_weapon_class",
+      "classification": "useful",
+      "kind": "weapon",
+      "pool_count": 1,
+      "grant": {
+        "method": "weapon_class",
+        "class_full_name": "BlueprintGeneratedClass /Game/Ents/BasicGuns/BP_LPSP_WEP_RL_01.BP_LPSP_WEP_RL_01_C",
+        "class_asset_path": "/Game/Ents/BasicGuns/BP_LPSP_WEP_RL_01",
+        "fallback_template_location_key": "crash_site_revolver",
+        "archetype": "explosive",
+        "slot": 5,
+        "template_location_key": "discovered_dahq_bp_weaponpickupbase_c_1fda696b"
+      }
+    },
+    {
+      "key": "sawnoff",
+      "name": "Sawn-Off Shotgun",
+      "ap_id": 4011,
+      "enabled": true,
+      "verification": "game_weapon_class",
+      "classification": "useful",
+      "kind": "weapon",
+      "pool_count": 1,
+      "grant": {
+        "method": "weapon_class",
+        "class_full_name": "BlueprintGeneratedClass /Game/Ents/BasicGuns/BP_LPSP_WEP_SawnOff.BP_LPSP_WEP_SawnOff_C",
+        "class_asset_path": "/Game/Ents/BasicGuns/BP_LPSP_WEP_SawnOff",
+        "fallback_template_location_key": "crash_site_revolver",
+        "archetype": "shotgun",
+        "slot": 2,
+        "template_location_key": "discovered_chrisrogue1_bp_weaponpickupbase_c_397d98fa"
+      }
+    },
+    {
+      "key": "shotgun_01",
+      "name": "Shotgun",
+      "ap_id": 4012,
+      "enabled": true,
+      "verification": "game_weapon_class",
+      "classification": "useful",
+      "kind": "weapon",
+      "pool_count": 1,
+      "grant": {
+        "method": "weapon_class",
+        "class_full_name": "BlueprintGeneratedClass /Game/Ents/BasicGuns/BP_LPSP_WEP_Shotgun_01.BP_LPSP_WEP_Shotgun_01_C",
+        "class_asset_path": "/Game/Ents/BasicGuns/BP_LPSP_WEP_Shotgun_01",
+        "fallback_template_location_key": "crash_site_revolver",
+        "archetype": "shotgun",
+        "slot": 2,
+        "template_location_key": "discovered_assault_bp_weaponpickupbase_c_dda6791d"
+      }
+    },
+    {
+      "key": "shotgunauto",
+      "name": "Automatic Shotgun",
+      "ap_id": 4013,
+      "enabled": true,
+      "verification": "game_weapon_class",
+      "classification": "useful",
+      "kind": "weapon",
+      "pool_count": 1,
+      "grant": {
+        "method": "weapon_class",
+        "class_full_name": "BlueprintGeneratedClass /Game/Ents/BasicGuns/BP_LPSP_WEP_ShotgunAuto.BP_LPSP_WEP_ShotgunAuto_C",
+        "class_asset_path": "/Game/Ents/BasicGuns/BP_LPSP_WEP_ShotgunAuto",
+        "fallback_template_location_key": "crash_site_revolver",
+        "archetype": "shotgun",
+        "slot": 2
+      }
+    },
+    {
+      "key": "smg_01",
+      "name": "SMG 01",
+      "ap_id": 4014,
+      "enabled": true,
+      "verification": "game_weapon_class",
+      "classification": "useful",
+      "kind": "weapon",
+      "pool_count": 1,
+      "grant": {
+        "method": "weapon_class",
+        "class_full_name": "BlueprintGeneratedClass /Game/Ents/BasicGuns/BP_LPSP_WEP_SMG_01.BP_LPSP_WEP_SMG_01_C",
+        "class_asset_path": "/Game/Ents/BasicGuns/BP_LPSP_WEP_SMG_01",
+        "fallback_template_location_key": "crash_site_revolver",
+        "archetype": "smg",
+        "slot": 1
+      }
+    },
+    {
+      "key": "smg_02",
+      "name": "SMG 02",
+      "ap_id": 4015,
+      "enabled": true,
+      "verification": "game_weapon_class",
+      "classification": "useful",
+      "kind": "weapon",
+      "pool_count": 1,
+      "grant": {
+        "method": "weapon_class",
+        "class_full_name": "BlueprintGeneratedClass /Game/Ents/BasicGuns/BP_LPSP_WEP_SMG_02.BP_LPSP_WEP_SMG_02_C",
+        "class_asset_path": "/Game/Ents/BasicGuns/BP_LPSP_WEP_SMG_02",
+        "fallback_template_location_key": "crash_site_revolver",
+        "archetype": "smg",
+        "slot": 1
+      }
+    },
+    {
+      "key": "smg_03",
+      "name": "SMG 03",
+      "ap_id": 4016,
+      "enabled": true,
+      "verification": "game_weapon_class",
+      "classification": "useful",
+      "kind": "weapon",
+      "pool_count": 1,
+      "grant": {
+        "method": "weapon_class",
+        "class_full_name": "BlueprintGeneratedClass /Game/Ents/BasicGuns/BP_LPSP_WEP_SMG_03.BP_LPSP_WEP_SMG_03_C",
+        "class_asset_path": "/Game/Ents/BasicGuns/BP_LPSP_WEP_SMG_03",
+        "fallback_template_location_key": "crash_site_revolver",
+        "archetype": "smg",
+        "slot": 1,
+        "template_location_key": "discovered_forest1_bp_weaponpickupbase_c_aaaa9eb9"
+      }
+    },
+    {
+      "key": "smg_04",
+      "name": "SMG 04",
+      "ap_id": 4017,
+      "enabled": true,
+      "verification": "game_weapon_class",
+      "classification": "useful",
+      "kind": "weapon",
+      "pool_count": 1,
+      "grant": {
+        "method": "weapon_class",
+        "class_full_name": "BlueprintGeneratedClass /Game/Ents/BasicGuns/BP_LPSP_WEP_SMG_04.BP_LPSP_WEP_SMG_04_C",
+        "class_asset_path": "/Game/Ents/BasicGuns/BP_LPSP_WEP_SMG_04",
+        "fallback_template_location_key": "crash_site_revolver",
+        "archetype": "smg",
+        "slot": 1
+      }
+    },
+    {
+      "key": "smg_05",
+      "name": "SMG 05",
+      "ap_id": 4018,
+      "enabled": true,
+      "verification": "game_weapon_class",
+      "classification": "useful",
+      "kind": "weapon",
+      "pool_count": 1,
+      "grant": {
+        "method": "weapon_class",
+        "class_full_name": "BlueprintGeneratedClass /Game/Ents/BasicGuns/BP_LPSP_WEP_SMG_05.BP_LPSP_WEP_SMG_05_C",
+        "class_asset_path": "/Game/Ents/BasicGuns/BP_LPSP_WEP_SMG_05",
+        "fallback_template_location_key": "crash_site_revolver",
+        "archetype": "smg",
+        "slot": 1,
+        "template_location_key": "discovered_crashsite_bp_weaponpickupbase_c_46b61c46"
+      }
+    },
+    {
+      "key": "sniper_01",
+      "name": "Sniper Rifle 01",
+      "ap_id": 4019,
+      "enabled": true,
+      "verification": "game_weapon_class",
+      "classification": "useful",
+      "kind": "weapon",
+      "pool_count": 1,
+      "grant": {
+        "method": "weapon_class",
+        "class_full_name": "BlueprintGeneratedClass /Game/Ents/BasicGuns/BP_LPSP_WEP_Sniper_01.BP_LPSP_WEP_Sniper_01_C",
+        "class_asset_path": "/Game/Ents/BasicGuns/BP_LPSP_WEP_Sniper_01",
+        "fallback_template_location_key": "crash_site_revolver",
+        "archetype": "sniper",
+        "slot": 4,
+        "template_location_key": "discovered_windtemple_bp_weaponpickupbase_c_d2003252"
+      }
+    },
+    {
+      "key": "sniper_02",
+      "name": "Sniper Rifle 02",
+      "ap_id": 4020,
+      "enabled": true,
+      "verification": "game_weapon_class",
+      "classification": "useful",
+      "kind": "weapon",
+      "pool_count": 1,
+      "grant": {
+        "method": "weapon_class",
+        "class_full_name": "BlueprintGeneratedClass /Game/Ents/BasicGuns/BP_LPSP_WEP_Sniper_02.BP_LPSP_WEP_Sniper_02_C",
+        "class_asset_path": "/Game/Ents/BasicGuns/BP_LPSP_WEP_Sniper_02",
+        "fallback_template_location_key": "crash_site_revolver",
+        "archetype": "sniper",
+        "slot": 4
+      }
+    },
+    {
+      "key": "sniper_03",
+      "name": "Sniper Rifle 03",
+      "ap_id": 4021,
+      "enabled": true,
+      "verification": "game_weapon_class",
+      "classification": "useful",
+      "kind": "weapon",
+      "pool_count": 1,
+      "grant": {
+        "method": "weapon_class",
+        "class_full_name": "BlueprintGeneratedClass /Game/Ents/BasicGuns/BP_LPSP_WEP_Sniper_03.BP_LPSP_WEP_Sniper_03_C",
+        "class_asset_path": "/Game/Ents/BasicGuns/BP_LPSP_WEP_Sniper_03",
+        "fallback_template_location_key": "crash_site_revolver",
+        "archetype": "sniper",
+        "slot": 4,
+        "template_location_key": "discovered_desert_1_bp_weaponpickupbase_c_02a3aae9"
+      }
+    },
+    {
+      "key": "sniper_explosive",
+      "name": "Explosive Sniper Rifle",
+      "ap_id": 4022,
+      "enabled": true,
+      "verification": "game_weapon_class",
+      "classification": "useful",
+      "kind": "weapon",
+      "pool_count": 1,
+      "grant": {
+        "method": "weapon_class",
+        "class_full_name": "BlueprintGeneratedClass /Game/Ents/BasicGuns/BP_LPSP_WEP_Sniper_Explosive.BP_LPSP_WEP_Sniper_Explosive_C",
+        "class_asset_path": "/Game/Ents/BasicGuns/BP_LPSP_WEP_Sniper_Explosive",
+        "fallback_template_location_key": "crash_site_revolver",
+        "archetype": "sniper",
+        "slot": 4
+      }
+    },
+    {
+      "key": "x13",
+      "name": "X-13",
+      "ap_id": 4023,
+      "enabled": true,
+      "verification": "game_weapon_class",
+      "classification": "useful",
+      "kind": "weapon",
+      "pool_count": 1,
+      "grant": {
+        "method": "weapon_class",
+        "class_full_name": "BlueprintGeneratedClass /Game/Ents/BasicGuns/BP_LPSP_WEP_X13.BP_LPSP_WEP_X13_C",
+        "class_asset_path": "/Game/Ents/BasicGuns/BP_LPSP_WEP_X13",
+        "fallback_template_location_key": "crash_site_revolver",
+        "archetype": "pistol",
+        "slot": 0,
+        "template_location_key": "discovered_farmslands_2_bp_weaponpickupbase_c_eee3bfcd"
+      }
+    },
+    {
+      "key": "agility_orb",
+      "name": "Agility Orb",
+      "ap_id": 9001,
+      "enabled": true,
+      "verification": "engine_api_verified",
+      "classification": "filler",
+      "kind": "filler",
+      "pool_count": "fill",
+      "grant": {
+        "method": "agility_orb",
+        "amount": 1
+      }
+    },
+    {
+      "key": "victory",
+      "name": "Victory",
+      "ap_id": 9999,
+      "enabled": true,
+      "verification": "locked_final_boss_item",
+      "classification": "progression",
+      "kind": "goal",
+      "pool_count": 0,
+      "grant": {
+        "method": "no_op",
+        "note": "Locked to Final Boss and used by the AP completion condition."
+      }
+    }
+  ]
+}

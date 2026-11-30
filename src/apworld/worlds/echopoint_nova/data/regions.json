@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "game": "Echo Point Nova",
+  "regions": [
+    {
+      "name": "Sphere 1",
+      "sphere": 1,
+      "requires": []
+    },
+    {
+      "name": "Sphere 2",
+      "sphere": 2,
+      "requires": [
+        {
+          "item": "Grapple",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Sphere 3",
+      "sphere": 3,
+      "requires": [
+        {
+          "item": "Progressive Artifact",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Sphere 4",
+      "sphere": 4,
+      "requires": [
+        {
+          "item": "Progressive Power",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "Sphere 5",
+      "sphere": 5,
+      "requires": [
+        {
+          "item": "Progressive Power",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "Sphere 6",
+      "sphere": 6,
+      "requires": [
+        {
+          "item": "Progressive Power",
+          "count": 4
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,455 @@
+{
+  "schema_version": 1,
+  "game": "Echo Point Nova",
+  "engine": {
+    "mode": "shadow",
+    "authority": "single_quest_engine",
+    "edge_source": "Quest.CompleteQuest followed by settled player-state sampling",
+    "secondary_edge_source": "Quest.CompleteQuestSecondary followed by settled player-state sampling",
+    "notes": [
+      "SmartQuest property declaration order is not quest order.",
+      "The Lua observer samples the settled primary and secondary player-state quests after completion without dereferencing UE4 soft-class parameter memory.",
+      "Archipelago consequences are attached only to nodes with an ap_location_key; all other quest transitions remain quest-only.",
+      "Asset paths were captured safely through epquestmap on 2026-11-21; null means SmartQuest reported None."
+    ]
+  },
+  "nodes": [
+    {
+      "property": "UTCQuest1",
+      "kind": "story",
+      "asset": "/Game/Quests/Tutorial_UTC2.Tutorial_UTC2_C"
+    },
+    {
+      "property": "ForcedQuest",
+      "kind": "system",
+      "asset": null
+    },
+    {
+      "property": "RogueQuest",
+      "kind": "story",
+      "asset": "/Game/Quests/Quest_Rogue.Quest_Rogue_C"
+    },
+    {
+      "property": "PistolQuest",
+      "kind": "pickup",
+      "asset": "/Game/Quests/Tutorial_Collect_Base_Child.Tutorial_Collect_Base_Child_C",
+      "ap_location_key": "crash_site_revolver"
+    },
+    {
+      "property": "BootsQuest",
+      "kind": "pickup",
+      "asset": "/Game/Quests/Tutorial_Collect_Boots.Tutorial_Collect_Boots_C",
+      "ap_location_key": "crash_site_jump_boots"
+    },
+    {
+      "property": "SMGQuest",
+      "kind": "pickup",
+      "asset": "/Game/Quests/Tutorial_Collect_SMG.Tutorial_Collect_SMG_C"
+    },
+    {
+      "property": "TargetPracticeQuest",
+      "kind": "activity",
+      "asset": "/Game/Quests/Tutorial_TgtBase.Tutorial_TgtBase_C"
+    },
+    {
+      "property": "HatQuest",
+      "kind": "pickup",
+      "asset": "/Game/Quests/Tutorial_Collect_hATS.Tutorial_Collect_Hats_C"
+    },
+    {
+      "property": "SledgeQuest",
+      "kind": "pickup",
+      "asset": "/Game/Quests/Tutorial_Collect_Sledge.Tutorial_Collect_Sledge_C",
+      "ap_location_key": "tutorial_pickaxe"
+    },
+    {
+      "property": "ShotgunQuest",
+      "kind": "pickup",
+      "asset": "/Game/Quests/Tutorial_Collect_Shotgun.Tutorial_Collect_Shotgun_C"
+    },
+    {
+      "property": "ShotgunARQuest",
+      "kind": "pickup",
+      "asset": "/Game/Quests/Tutorial_Collect_ARShotgun.Tutorial_Collect_ARShotgun_C"
+    },
+    {
+      "property": "NadeQuest",
+      "kind": "pickup",
+      "asset": "/Game/Quests/Tutorial_Collect_Nade.Tutorial_Collect_Nade_C"
+    },
+    {
+      "property": "ModuleQuest",
+      "kind": "pickup",
+      "asset": "/Game/Quests/Tutorial_Collect_Module.Tutorial_Collect_Module_C"
+    },
+    {
+      "property": "GoToLabQuest",
+      "kind": "travel",
+      "asset": "/Game/Quests/Tutorial_LABACTUAL.Tutorial_LABACTUAL_C"
+    },
+    {
+      "property": "AdrenalineQuest",
+      "kind": "pickup",
+      "asset": "/Game/Quests/Tutorial_Collect_Adrenaline.Tutorial_Collect_Adrenaline_C"
+    },
+    {
+      "property": "GroundPoundQuest",
+      "kind": "equipment",
+      "asset": "/Game/Quests/Tutorial_Collect_GroundPound.Tutorial_Collect_GroundPound_C",
+      "ap_location_key": "discovered_surfzonetop_bp_modulepickup_c_13393f49",
+      "completion_policy": "complete_without_vanilla_reward_when_location_checked",
+      "next_property": "SniperQuest"
+    },
+    {
+      "property": "GrappleQuest",
+      "kind": "pickup",
+      "asset": "/Game/Quests/Tutorial_Collect_Base_Grapple.Tutorial_Collect_Base_Grapple_C",
+      "ap_location_key": "assault_course_grapple"
+    },
+    {
+      "property": "SniperQuest",
+      "kind": "pickup",
+      "asset": "/Game/Quests/Tutorial_Collect_Base_Sniper.Tutorial_Collect_Base_Sniper_C",
+      "ap_location_key": "discovered_windtemple_bp_weaponpickupbase_c_d2003252",
+      "next_property": "ARQuest"
+    },
+    {
+      "property": "LauncherQuest",
+      "kind": "pickup",
+      "asset": null
+    },
+    {
+      "property": "ARQuest",
+      "kind": "pickup",
+      "asset": "/Game/Quests/Tutorial_Collect_AR.Tutorial_Collect_AR_C",
+      "ap_location_key": "discovered_windtemple_bp_weaponpickupbase_c_7ed69475",
+      "next_property": "Orb1Quest"
+    },
+    {
+      "property": "Orb1Quest",
+      "kind": "pickup",
+      "asset": "/Game/Quests/Scan_Quest_Base.Scan_Quest_Base_C"
+    },
+    {
+      "property": "BoardQuest",
+      "kind": "pickup",
+      "asset": "/Game/Quests/Tutorial_Collect_Board_2.Tutorial_Collect_Board_2_C",
+      "ap_location_key": "hoverboard_area_hoverboard"
+    },
+    {
+      "property": "OrbsQuest",
+      "kind": "story",
+      "asset": "/Game/Quests/Tutorial_OrbHunt.Tutorial_OrbHunt_C"
+    },
+    {
+      "property": "ColossusQuest",
+      "kind": "boss",
+      "asset": "/Game/Quests/Quest_Colossus.Quest_Colossus_C"
+    },
+    {
+      "property": "FindColossusQuest",
+      "kind": "travel",
+      "asset": "/Game/Quests/Tutorial_FindColl.Tutorial_FindColl_C"
+    },
+    {
+      "property": "TrainQuest",
+      "kind": "activity",
+      "asset": "/Game/Quests/Tutorial_FindTrain.Tutorial_FindTrain_C"
+    },
+    {
+      "property": "TryWindQuest",
+      "kind": "activity",
+      "asset": "/Game/Quests/Tutorial_WindJump.Tutorial_WindJump_C"
+    },
+    {
+      "property": "TryIceQuest",
+      "kind": "activity",
+      "asset": "/Game/Quests/Tutorial_TryIce.Tutorial_TryIce_C"
+    },
+    {
+      "property": "DragonflyQuest",
+      "kind": "boss",
+      "asset": "/Game/Quests/Tutorial_FindFly.Tutorial_FindFly_C"
+    },
+    {
+      "property": "LizardQuest",
+      "kind": "boss",
+      "asset": "/Game/Quests/Tutorial_FindLizard.Tutorial_FindLizard_C"
+    },
+    {
+      "property": "ReadLog1",
+      "kind": "log",
+      "asset": "/Game/Quests/Tutorial_Log_Base_Child.Tutorial_Log_Base_Child_C"
+    },
+    {
+      "property": "ReadLog2",
+      "kind": "log",
+      "asset": "/Game/Quests/Tutorial_Log_Base_Child1.Tutorial_Log_Base_Child1_C"
+    },
+    {
+      "property": "ReadLogPreTree",
+      "kind": "log",
+      "asset": "/Game/Quests/Tutorial_Log_PreTree.Tutorial_Log_PreTree_C"
+    },
+    {
+      "property": "ReadPostTree",
+      "kind": "log",
+      "asset": null
+    },
+    {
+      "property": "ReadLog3",
+      "kind": "log",
+      "asset": "/Game/Quests/Tutorial_Log_Base_Child2.Tutorial_Log_Base_Child2_C"
+    },
+    {
+      "property": "ReadLog3AlreadyHadOrbs",
+      "kind": "log",
+      "asset": "/Game/Quests/Tutorial_Log_Base_SkipScan.Tutorial_Log_Base_SkipScan_C"
+    },
+    {
+      "property": "ReadLog4",
+      "kind": "log",
+      "asset": "/Game/Quests/Tutorial_Log_Base_Child3.Tutorial_Log_Base_Child3_C"
+    },
+    {
+      "property": "ReadLog5",
+      "kind": "log",
+      "asset": "/Game/Quests/Tutorial_Log_Base_Child4.Tutorial_Log_Base_Child4_C"
+    },
+    {
+      "property": "ReadLog6",
+      "kind": "log",
+      "asset": "/Game/Quests/Tutorial_Log_Base_Child5.Tutorial_Log_Base_Child5_C"
+    },
+    {
+      "property": "ReadLog7",
+      "kind": "log",
+      "asset": "/Game/Quests/Tutorial_Log_7.Tutorial_Log_7_C"
+    },
+    {
+      "property": "ReadLog8",
+      "kind": "log",
+      "asset": "/Game/Quests/Tutorial_Log_8.Tutorial_Log_8_C"
+    },
+    {
+      "property": "ReadLog9",
+      "kind": "log",
+      "asset": "/Game/Quests/Tutorial_Log_9.Tutorial_Log_9_C"
+    },
+    {
+      "property": "ReadLog10",
+      "kind": "log",
+      "asset": "/Game/Quests/Tutorial_Log_10.Tutorial_Log_10_C"
+    },
+    {
+      "property": "ReadLog11",
+      "kind": "log",
+      "asset": "/Game/Quests/Tutorial_Log_11.Tutorial_Log_11_C"
+    },
+    {
+      "property": "ReadLog12",
+      "kind": "log",
+      "asset": "/Game/Quests/Tutorial_Log_12.Tutorial_Log_12_C"
+    },
+    {
+      "property": "ReadLog13",
+      "kind": "log",
+      "asset": "/Game/Quests/Tutorial_Log_13.Tutorial_Log_13_C"
+    },
+    {
+      "property": "ReadLog14",
+      "kind": "log",
+      "asset": "/Game/Quests/Tutorial_Log_14.Tutorial_Log_14_C"
+    },
+    {
+      "property": "ReadLog15",
+      "kind": "log",
+      "asset": "/Game/Quests/Tutorial_Log_15.Tutorial_Log_15_C"
+    },
+    {
+      "property": "ReadLog16",
+      "kind": "log",
+      "asset": "/Game/Quests/Tutorial_Log_16.Tutorial_Log_16_C"
+    },
+    {
+      "property": "ReadLog17",
+      "kind": "log",
+      "asset": "/Game/Quests/Tutorial_Log_17.Tutorial_Log_17_C"
+    },
+    {
+      "property": "ReadLog18",
+      "kind": "log",
+      "asset": "/Game/Quests/Tutorial_Log_18.Tutorial_Log_18_C"
+    },
+    {
+      "property": "ReadLog19",
+      "kind": "log",
+      "asset": null
+    },
+    {
+      "property": "ReadLog20",
+      "kind": "log",
+      "asset": "/Game/Quests/Tutorial_Log_20.Tutorial_Log_20_C"
+    },
+    {
+      "property": "FinalFinalLog",
+      "kind": "log",
+      "asset": "/Game/Quests/Tutorial_Log_FinalFinal.Tutorial_Log_FinalFinal_C"
+    },
+    {
+      "property": "PlaceQuest",
+      "kind": "story",
+      "asset": "/Game/Quests/Tutorial_PlaceArtus.Tutorial_PlaceArtus_C"
+    },
+    {
+      "property": "FinalQuest",
+      "kind": "finale",
+      "asset": "/Game/Quests/Tutorial_FinalZone.Tutorial_FinalZone_C"
+    },
+    {
+      "property": "KillThemAllQuest",
+      "kind": "combat",
+      "asset": "/Game/Quests/Quest_OrbFightCount.Quest_OrbFightCount_C"
+    },
+    {
+      "property": "FinaleQuest",
+      "kind": "finale",
+      "asset": "/Game/Quests/Quest_Finale.Quest_Finale_C"
+    },
+    {
+      "property": "DebugQuest",
+      "kind": "debug",
+      "asset": "/Game/Quests/Tutorial_TgtBase.Tutorial_TgtBase_C"
+    },
+    {
+      "property": "CastleOrbQuest",
+      "kind": "orb",
+      "asset": "/Game/Quests/Tutorial_CastleOrb.Tutorial_CastleOrb_C"
+    },
+    {
+      "property": "CircleOrbQuest",
+      "kind": "orb",
+      "asset": "/Game/Quests/Tutorial_Orb1_ChildSentry.Tutorial_Orb1_ChildSentry_C"
+    },
+    {
+      "property": "DesertOrbQuest",
+      "kind": "orb",
+      "asset": "/Game/Quests/Tutorial_Orb1_Desert.Tutorial_Orb1_Desert_C"
+    },
+    {
+      "property": "CompletionistQuest",
+      "kind": "completion",
+      "asset": "/Game/Quests/Tutorial_Completionist.Tutorial_Completionist_C"
+    },
+    {
+      "property": "UVONGAME",
+      "kind": "system",
+      "asset": "/Game/Quests/Tutorial_BeatGame.Tutorial_BeatGame_C"
+    },
+    {
+      "property": "FirstScanQuest",
+      "kind": "scan",
+      "asset": "/Game/Quests/Scan_Quest_Base.Scan_Quest_Base_C"
+    },
+    {
+      "property": "FirstTripleScanQuest",
+      "kind": "scan",
+      "asset": "/Game/Quests/Quest_OrbHuntBase.Quest_OrbHuntBase_C"
+    },
+    {
+      "property": "SecondScanQuest",
+      "kind": "scan",
+      "asset": "/Game/Quests/Quest_OrbHuntBase_Child.Quest_OrbHuntBase_Child_C"
+    },
+    {
+      "property": "ThirdScanQuest",
+      "kind": "scan",
+      "asset": "/Game/Quests/Quest_OrbHuntBase_Child1.Quest_OrbHuntBase_Child1_C"
+    },
+    {
+      "property": "FourthScanQuest",
+      "kind": "scan",
+      "asset": "/Game/Quests/Quest_OrbHuntBase_Child1_2.Quest_OrbHuntBase_Child1_2_C"
+    },
+    {
+      "property": "FifthScanQuest",
+      "kind": "scan",
+      "asset": "/Game/Quests/Quest_OrbHuntBase_Child1_3.Quest_OrbHuntBase_Child1_3_C"
+    },
+    {
+      "property": "SixthScanQuest",
+      "kind": "scan",
+      "asset": "/Game/Quests/Quest_OrbHuntBase_Child1_4.Quest_OrbHuntBase_Child1_4_C"
+    },
+    {
+      "property": "SeventhScanQuest",
+      "kind": "scan",
+      "asset": "/Game/Quests/Quest_OrbHuntBase_Child1_5.Quest_OrbHuntBase_Child1_5_C"
+    },
+    {
+      "property": "FirstFetchQuest",
+      "kind": "fetch",
+      "asset": "/Game/Quests/Tutorial_Overlap_Tree.Tutorial_Overlap_Tree_C"
+    },
+    {
+      "property": "TreeFetchQuest",
+      "kind": "fetch",
+      "asset": "/Game/Quests/Tutorial_Overlap_Tree2.Tutorial_Overlap_Tree2_C"
+    },
+    {
+      "property": "SecondFetchQuest",
+      "kind": "fetch",
+      "asset": "/Game/Quests/Tutorial_Overlap_Village.Tutorial_Overlap_Village_C"
+    },
+    {
+      "property": "DesertFetchQuest",
+      "kind": "fetch",
+      "asset": "/Game/Quests/Tutorial_Artifact_Base_Desert.Tutorial_Artifact_Base_Desert_C"
+    },
+    {
+      "property": "IceFetchQuest0",
+      "kind": "fetch",
+      "asset": "/Game/Quests/Tutorial_Overlap_Drift.Tutorial_Overlap_Drift_C"
+    },
+    {
+      "property": "IceFetchQuest1",
+      "kind": "fetch",
+      "asset": "/Game/Quests/Tutorial_Artifact_3Ice.Tutorial_Artifact_3Ice_C"
+    },
+    {
+      "property": "IceFetchQuest2",
+      "kind": "fetch",
+      "asset": "/Game/Quests/Tutorial_Overlap_MtnBase.Tutorial_Overlap_MtnBase_C"
+    },
+    {
+      "property": "LavaFetchQuest0",
+      "kind": "fetch",
+      "asset": "/Game/Quests/Tutorial_Overlap_Lava0.Tutorial_Overlap_Lava0_C"
+    },
+    {
+      "property": "LavaFetchQuest1",
+      "kind": "fetch",
+      "asset": "/Game/Quests/Tutorial_Overlap_Lava1.Tutorial_Overlap_Lava1_C"
+    },
+    {
+      "property": "LavaFetchQuest2",
+      "kind": "fetch",
+      "asset": "/Game/Quests/Tutorial_Overlap_Lava2.Tutorial_Overlap_Lava2_C"
+    },
+    {
+      "property": "QuarryFetchQuest",
+      "kind": "fetch",
+      "asset": "/Game/Quests/Tutorial_Overlap_Quarry.Tutorial_Overlap_Quarry_C"
+    },
+    {
+      "property": "DefeatSpaceQuest",
+      "kind": "combat",
+      "asset": "/Game/Quests/Tutorial_DestorySpaceSptation.Tutorial_DestorySpaceSptation_C"
+    },
+    {
+      "property": "RadarLogQuest",
+      "kind": "log",
+      "asset": "/Game/Quests/Tutorial_Log_Base_2.Tutorial_Log_Base_2_C"
+    }
+  ]
+}

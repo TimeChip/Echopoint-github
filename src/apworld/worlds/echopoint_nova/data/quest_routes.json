@@ -1,0 +1,289 @@
+{
+  "schema_version": 1,
+  "game": "Echo Point Nova",
+  "notes": [
+    "The explicit routes bridge only pickup nodes whose vanilla inventory-based quest reconstruction may be absent or stale.",
+    "Routes force one successor without rewriting SmartQuest properties; the game's original graph remains authoritative for every later quest.",
+    "redirect_properties are retained as catalog history but are deliberately not installed at runtime.",
+    "The Pickaxe route is catalogued for the next native/Lua implementation pass and is not yet fully runtime-verified."
+  ],
+  "routes": [
+    {
+      "key": "revolver_to_boots",
+      "enabled": true,
+      "verification": "runtime_verified",
+      "trigger": {
+        "type": "location_checked",
+        "location_key": "crash_site_revolver"
+      },
+      "story_pickup_script_id": "Pistol",
+      "from_property": "PistolQuest",
+      "to_property": "BootsQuest",
+      "redirect_properties": [
+        "PistolQuest"
+      ]
+    },
+    {
+      "key": "boots_to_smg",
+      "enabled": true,
+      "verification": "runtime_verified_and_cold_restart_verified",
+      "trigger": {
+        "type": "location_checked",
+        "location_key": "crash_site_jump_boots"
+      },
+      "story_pickup_script_id": null,
+      "from_property": "BootsQuest",
+      "to_property": "SMGQuest",
+      "redirect_properties": [
+        "PistolQuest",
+        "BootsQuest"
+      ]
+    },
+    {
+      "key": "smg_to_target_practice",
+      "enabled": true,
+      "verification": "runtime_pickup_identity_verified",
+      "trigger": {
+        "type": "location_checked",
+        "location_key": "discovered_crashsite_bp_weaponpickupbase_c_46b61c46"
+      },
+      "story_pickup_script_id": null,
+      "from_property": "SMGQuest",
+      "to_property": "TargetPracticeQuest",
+      "redirect_properties": [
+        "PistolQuest",
+        "BootsQuest",
+        "SMGQuest"
+      ]
+    },
+    {
+      "key": "target_practice_to_pickaxe",
+      "enabled": true,
+      "verification": "required_by_runtime_behavior",
+      "trigger": {
+        "type": "quest_completed",
+        "quest_property": "TargetPracticeQuest",
+        "quest_name_contains": "Tutorial_TgtBase"
+      },
+      "story_pickup_script_id": null,
+      "from_property": "TargetPracticeQuest",
+      "to_property": "SledgeQuest",
+      "redirect_properties": [
+        "PistolQuest",
+        "BootsQuest",
+        "SMGQuest",
+        "TargetPracticeQuest"
+      ]
+    },
+    {
+      "key": "pickaxe_to_board",
+      "enabled": true,
+      "verification": "quest_identity_verified_transition_pending",
+      "trigger": {
+        "type": "location_checked",
+        "location_key": "tutorial_pickaxe"
+      },
+      "story_pickup_script_id": "Sledge",
+      "from_property": "SledgeQuest",
+      "to_property": "BoardQuest",
+      "redirect_properties": [
+        "PistolQuest",
+        "BootsQuest",
+        "SMGQuest",
+        "TargetPracticeQuest",
+        "SledgeQuest"
+      ]
+    },
+    {
+      "key": "board_to_nade",
+      "enabled": true,
+      "verification": "runtime_successor_verified_route_pending",
+      "trigger": {
+        "type": "location_checked",
+        "location_key": "hoverboard_area_hoverboard"
+      },
+      "story_pickup_script_id": "Board",
+      "from_property": "BoardQuest",
+      "to_property": "NadeQuest",
+      "redirect_properties": [
+        "PistolQuest",
+        "BootsQuest",
+        "SMGQuest",
+        "TargetPracticeQuest",
+        "SledgeQuest",
+        "BoardQuest"
+      ]
+    },
+    {
+      "key": "nade_to_shotgun",
+      "enabled": true,
+      "verification": "runtime_successor_verified_and_reload_recovery_required",
+      "trigger": {
+        "type": "location_checked",
+        "location_key": "discovered_nadezone_bp_weaponpickup_sledge_grenade_c_4ef35908"
+      },
+      "story_pickup_script_id": null,
+      "from_property": "NadeQuest",
+      "to_property": "ShotgunQuest",
+      "redirect_properties": [
+        "PistolQuest",
+        "BootsQuest",
+        "SMGQuest",
+        "TargetPracticeQuest",
+        "SledgeQuest",
+        "BoardQuest",
+        "NadeQuest"
+      ]
+    },
+    {
+      "key": "shotgun_to_grapple",
+      "enabled": true,
+      "verification": "runtime_pickup_and_successor_identity_verified",
+      "trigger": {
+        "type": "location_checked",
+        "location_key": "discovered_assault_bp_weaponpickupbase_c_dda6791d"
+      },
+      "story_pickup_script_id": null,
+      "from_property": "ShotgunQuest",
+      "to_property": "GrappleQuest",
+      "redirect_properties": [
+        "PistolQuest",
+        "BootsQuest",
+        "SMGQuest",
+        "TargetPracticeQuest",
+        "SledgeQuest",
+        "BoardQuest",
+        "NadeQuest",
+        "ShotgunQuest"
+      ]
+    },
+    {
+      "key": "grapple_to_lab",
+      "enabled": true,
+      "verification": "observed_natural_successor_and_required_regression_fix",
+      "trigger": {
+        "type": "location_checked",
+        "location_key": "assault_course_grapple"
+      },
+      "story_pickup_script_id": "Grapple",
+      "from_property": "GrappleQuest",
+      "to_property": "GoToLabQuest",
+      "redirect_properties": [
+        "PistolQuest",
+        "BootsQuest",
+        "SMGQuest",
+        "TargetPracticeQuest",
+        "SledgeQuest",
+        "BoardQuest",
+        "NadeQuest",
+        "ShotgunQuest",
+        "GrappleQuest"
+      ]
+    },
+    {
+      "key": "lab_arrival_to_adrenaline",
+      "enabled": true,
+      "verification": "runtime_completequest_identity_and_successor_verified",
+      "trigger": {
+        "type": "quest_completed",
+        "quest_property": "GoToLabQuest",
+        "quest_name_contains": "Tutorial_LABACTUAL"
+      },
+      "story_pickup_script_id": null,
+      "from_property": "GoToLabQuest",
+      "to_property": "AdrenalineQuest",
+      "redirect_properties": [
+        "PistolQuest",
+        "BootsQuest",
+        "SMGQuest",
+        "TargetPracticeQuest",
+        "SledgeQuest",
+        "BoardQuest",
+        "NadeQuest",
+        "ShotgunQuest",
+        "GrappleQuest",
+        "GoToLabQuest"
+      ]
+    },
+    {
+      "key": "adrenaline_to_ground_pound",
+      "enabled": true,
+      "verification": "runtime_pickup_guid_and_story_order_verified",
+      "trigger": {
+        "type": "location_checked",
+        "location_key": "discovered_lab_bp_modulepickup_c_32a66a48"
+      },
+      "story_pickup_script_id": null,
+      "from_property": "AdrenalineQuest",
+      "to_property": "GroundPoundQuest",
+      "redirect_properties": [
+        "PistolQuest",
+        "BootsQuest",
+        "SMGQuest",
+        "TargetPracticeQuest",
+        "SledgeQuest",
+        "BoardQuest",
+        "NadeQuest",
+        "ShotgunQuest",
+        "GrappleQuest",
+        "GoToLabQuest",
+        "AdrenalineQuest"
+      ]
+    },
+    {
+      "key": "sniper_to_ar",
+      "enabled": true,
+      "verification": "quest_asset_ent_id_and_runtime_pickup_guid_verified",
+      "trigger": {
+        "type": "location_checked",
+        "location_key": "discovered_windtemple_bp_weaponpickupbase_c_d2003252"
+      },
+      "story_pickup_script_id": "sniper",
+      "from_property": "SniperQuest",
+      "to_property": "ARQuest",
+      "redirect_properties": [
+        "PistolQuest",
+        "BootsQuest",
+        "SMGQuest",
+        "TargetPracticeQuest",
+        "SledgeQuest",
+        "BoardQuest",
+        "NadeQuest",
+        "ShotgunQuest",
+        "GrappleQuest",
+        "GoToLabQuest",
+        "AdrenalineQuest",
+        "GroundPoundQuest",
+        "SniperQuest"
+      ]
+    },
+    {
+      "key": "ar_to_first_orb",
+      "enabled": true,
+      "verification": "quest_asset_ent_id_and_runtime_pickup_guid_verified",
+      "trigger": {
+        "type": "location_checked",
+        "location_key": "discovered_windtemple_bp_weaponpickupbase_c_7ed69475"
+      },
+      "story_pickup_script_id": "ar",
+      "from_property": "ARQuest",
+      "to_property": "Orb1Quest",
+      "redirect_properties": [
+        "PistolQuest",
+        "BootsQuest",
+        "SMGQuest",
+        "TargetPracticeQuest",
+        "SledgeQuest",
+        "BoardQuest",
+        "NadeQuest",
+        "ShotgunQuest",
+        "GrappleQuest",
+        "GoToLabQuest",
+        "AdrenalineQuest",
+        "GroundPoundQuest",
+        "SniperQuest",
+        "ARQuest"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.venv/
+build/
+Output*/
+*.pdb
+*.lib
+*.exp
+
+# Runtime state generated beside the UE4SS mod.
+ap_inbox.log
+ap_outbox.log
+ap_checked_locations.log
+ap_weapon_slot_assignments.log
+ap_profile_binding.txt
+ap_identity.txt
+ap_runtime_gate.txt
+ap_session.txt
+discovery.log
